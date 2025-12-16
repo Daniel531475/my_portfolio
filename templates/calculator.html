@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Simple Calculator</h2>
+<p>Enter two numbers and I will add them together.</p>
+
+<form method="POST">
+    <label for="a">First number:</label><br>
+    <input type="text" id="a" name="a"><br><br>
+
+    <label for="b">Second number:</label><br>
+    <input type="text" id="b" name="b"><br><br>
+
+    <button type="submit">Calculate</button>
+</form>
+
+{% if result is not none %}
+    <h3>Result: {{ result }}</h3>
+{% endif %}
+{% endblock %}
